@@ -1,0 +1,9 @@
+# expected: decode exits 0, summary accepted=4 rejected=0
+# public redacted PTP id4 vector: four active contacts id0..3
+04 03 44 04 71 01 07 01 04 92 02 0b b6 04 4f 03 0f bd 06 a2 03 00 00 00 00 00 fc 86 04 00
+# lift of contact id1: one reported, zero active
+04 05 01 04 92 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 87 01 00
+# button pressed, no contact
+04 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 34 12 00 01
+# boot mouse report, 4 bytes, no report id: buttons=1 dx=-2 dy=3 wheel=0
+01 fe 03 00

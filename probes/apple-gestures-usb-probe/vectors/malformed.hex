@@ -1,0 +1,27 @@
+# expected: decode exits 5, summary accepted=0 rejected=13, one REJECT per line
+# report id 0x05
+05 03 44 04 71 01 07 01 04 92 02 0b b6 04 4f 03 0f bd 06 a2 03 00 00 00 00 00 fc 86 04 00
+# contact count 6 above 5 slots
+04 03 44 04 71 01 07 01 04 92 02 0b b6 04 4f 03 0f bd 06 a2 03 00 00 00 00 00 fc 86 06 00
+# x 1974 above 1973
+04 03 b6 07 71 01 07 01 04 92 02 0b b6 04 4f 03 0f bd 06 a2 03 00 00 00 00 00 fc 86 04 00
+# y 1459 above 1458
+04 03 44 04 b3 05 07 01 04 92 02 0b b6 04 4f 03 0f bd 06 a2 03 00 00 00 00 00 fc 86 04 00
+# duplicate contact id 0
+04 03 44 04 71 01 03 01 04 92 02 0b b6 04 4f 03 0f bd 06 a2 03 00 00 00 00 00 fc 86 04 00
+# contact count 3 but slot 3 filled
+04 03 44 04 71 01 07 01 04 92 02 0b b6 04 4f 03 0f bd 06 a2 03 00 00 00 00 00 fc 86 03 00
+# reserved flag bits in slot 0
+04 23 44 04 71 01 07 01 04 92 02 0b b6 04 4f 03 0f bd 06 a2 03 00 00 00 00 00 fc 86 04 00
+# reserved button bits
+04 03 44 04 71 01 07 01 04 92 02 0b b6 04 4f 03 0f bd 06 a2 03 00 00 00 00 00 fc 86 04 02
+# truncated 3 bytes
+04 03 44
+# oversized 31 bytes
+04 03 44 04 71 01 07 01 04 92 02 0b b6 04 4f 03 0f bd 06 a2 03 00 00 00 00 00 fc 86 04 00 00
+# odd hex digit count
+04 0
+# non hex character
+04 zz
+# 5 byte report
+01 02 03 04 05
