@@ -1,10 +1,33 @@
-<img src="apps/gestes-pave/kit/Trackpad.png" width="104" align="right" alt="Gestes Pavé: three fingers on a trackpad">
+<div align="center">
 
-# Amazon Basics USB trackpad gestures for macOS
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/supersocks/dark.svg">
+  <img src=".github/supersocks/light.svg" alt="Three fingertips swiping right on a wired trackpad, in ASCII" width="420">
+</picture>
 
-**Does your Amazon Basics touchpad move the pointer on a Mac but refuse to scroll or switch desktops?** Gestes Pavé is an experimental menu bar app for the wired Telink `248a:8278` revision `0105`. It reads individual contacts and turns them into pointer movement, two-finger scrolling and three-finger shortcuts for Spaces, Mission Control and App Exposé.
+# Gestes Pavé · Amazon Basics USB trackpad gestures for macOS
 
-**[Download the Mac app (ZIP)](https://github.com/iamsupersocks/amazon-basics-trackpad-macos/releases/download/v0.2.0/Gestes-Pave-0.2.0-macOS-arm64.zip)** · [Release notes and checksum](https://github.com/iamsupersocks/amazon-basics-trackpad-macos/releases/tag/v0.2.0) · [Français](README.fr.md) · [USB investigation and benchmarks](bench/README.md)
+**Scroll with two fingers and switch Mac desktops with three on an Amazon Basics USB trackpad.**
+
+Gestes Pavé is an experimental menu bar app for the wired Telink `248a:8278` revision `0105`. Apple silicon only.
+
+<p>
+  <a href="#is-my-touchpad-supported"><img src="https://img.shields.io/badge/macOS-27.0%2B-4268ad?style=flat-square" alt="macOS: 27.0+"></a>
+  <a href="#is-my-touchpad-supported"><img src="https://img.shields.io/badge/USB-248a:8278-4e6476?style=flat-square" alt="USB: 248a:8278"></a>
+  <a href="https://github.com/iamsupersocks/amazon-basics-trackpad-macos/releases/tag/v0.2.0"><img src="https://img.shields.io/badge/release-0.2.0-00786b?style=flat-square" alt="release: 0.2.0"></a>
+</p>
+
+<p><strong><a href="https://github.com/iamsupersocks/amazon-basics-trackpad-macos/releases/download/v0.2.0/Gestes-Pave-0.2.0-macOS-arm64.zip">Download Gestes Pavé for Mac (ZIP) →</a></strong></p>
+
+<p>
+  <a href="#is-my-touchpad-supported">Check your model</a> ·
+  <a href="#install-and-try-your-first-swipe">Install</a> ·
+  <a href="https://github.com/iamsupersocks/amazon-basics-trackpad-macos/releases/tag/v0.2.0">Release notes and checksum</a> ·
+  <a href="bench/README.md">USB bench</a> ·
+  <a href="README.fr.md">Français</a>
+</p>
+
+</div>
 
 > **Before installing** — Apple silicon, macOS 27.0 minimum. Tested on one wired unit and one Mac. The public ZIP is **ad hoc signed, not notarized**. It has no verified developer identity. Gatekeeper may block it. You can [build from source](#build-from-source) instead. Keep a second pointing device available during setup: the app takes exclusive control of this USB pad while running.
 
